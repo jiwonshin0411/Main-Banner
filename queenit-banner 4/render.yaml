@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: banner-studio
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: APP_PASSWORD
+        sync: false
+      - key: IMAGE_SIZE
+        value: 2K
+      - key: NODE_VERSION
+        value: "22"

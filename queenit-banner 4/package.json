@@ -1,0 +1,20 @@
+{
+  "name": "queenit-banner-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "퀸잇 상품 링크 → 고정 인물·포즈로 1:1 고화질 배너를 생성하는 채팅형 웹앱",
+  "scripts": {
+    "start": "node server.js",
+    "sync-drive": "node scripts/sync-drive.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "sharp": "^0.33.5"
+  }
+}
